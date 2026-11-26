@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNotes by Akshaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>TechNotes</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Welcome to TechNotes by Akshaya!</h1>
+    <p>Your learning journey starts here.</p>
+    <a href="#subjects" class="btn">Explore Notes</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We provide simple notes and study materials for students.</p>
+</section>
+
+<section id="subjects">
+    <h2>Our Subjects</h2>
+    <div class="container">
+        <div class="card">
+            <h3>NLP</h3>
+            <p>Learn Natural Language Processing.</p>
+        </div>
+        <div class="card">
+            <h3>Data Analytics</h3>
+            <p>Learn data analysis concepts.</p>
+        </div>
+        <div class="card">
+            <h3>DevOps</h3>
+            <p>Learn DevOps tools and concepts.</p>
+        </div>
+        <div class="card">
+            <h3>Computer Networks</h3>
+            <p>Learn networking fundamentals.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Instagram: @technotesby.akshaya</p>
+</section>
+
+<footer>
+    <p>© 2026 TechNotes by Akshaya</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
