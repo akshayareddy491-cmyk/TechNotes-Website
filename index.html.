@@ -63,3 +63,84 @@
 <script src="script.js"></script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNotes by Akshaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📚 TechNotes by Akshaya</h1>
+    <p>Your Learning Partner | Learn. Practice. Succeed.</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Welcome to TechNotes!</h2>
+    <p>Learn Engineering Subjects Easily with Simple Notes.</p>
+    <a href="#subjects" class="btn">Explore Notes</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am Akshaya, a Computer Science Engineering student.</p>
+    <p>My goal is to help students understand technical subjects
+    through simple notes and study materials.</p>
+</section>
+
+<section id="subjects">
+    <h2>Our Subjects</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>📘 NLP</h3>
+            <p>Natural Language Processing notes.</p>
+            <a href="notes/nlp.pdf" class="btn" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h3>📊 Data Analytics</h3>
+            <p>Learn data analytics concepts.</p>
+            <a href="notes/data-analytics.pdf" class="btn" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h3>💻 DevOps</h3>
+            <p>DevOps concepts and important topics.</p>
+            <a href="notes/devops.pdf" class="btn" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Computer Networks</h3>
+            <p>Computer Networks study materials.</p>
+            <a href="notes/cn.pdf" class="btn" download>Download Notes</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Follow me for more study materials!</p>
+    <a href="https://www.instagram.com/technotesby.akshaya/"
+       target="_blank" class="btn">Instagram</a>
+</section>
+
+<footer>
+    <p>© 2026 TechNotes by Akshaya | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
